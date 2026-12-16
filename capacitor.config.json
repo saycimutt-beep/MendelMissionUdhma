@@ -1,0 +1,6 @@
+{
+  "appId": "id.mendelmission.genetics",
+  "appName": "Mendel Mission",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
